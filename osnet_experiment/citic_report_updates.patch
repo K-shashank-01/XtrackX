@@ -1,0 +1,41 @@
+diff --git a/datasets/CITIC_MTMC/synchronization_report.md b/datasets/CITIC_MTMC/synchronization_report.md
+--- a/datasets/CITIC_MTMC/synchronization_report.md
++++ b/datasets/CITIC_MTMC/synchronization_report.md
+@@ -19,3 +19,13 @@ Those are source-script ground-truth reference ranges; they do not prove every M
+-Camera-specific offsets, residual alignment, temporal drift, and an actual common valid time interval are unverified. A defensible general mapping is `video_time(camera) = shared_time - camera_offset`; camera offsets are unknown and no numerical value is asserted. The contact sheets use equal file-relative times solely for inspection; they are not synchronized previews. Representative sheets were visually inspected, but no precise shared physical event has yet been established across the five cameras. No synchronized mosaic has been generated.
++Camera-specific offsets, residual alignment, temporal drift, and an actual common valid time interval are unverified. A defensible general mapping is `video_time(camera) = shared_time - camera_offset`; camera offsets are unknown and no numerical value is asserted. The contact sheets and the three mosaics in `previews/` use equal file-relative times solely for inspection; they are provisional, not verified synchronized previews. A precise shared physical event has not yet been established across the five cameras.
+ 
+ To finish validation, inspect continuous overlapping HallWide/HallSeg events near the start, middle and end, compare corresponding event times, then record offset and residual drift; check other camera pairs through calibrated overlap or a reliable event. A shared event in one pair does not independently establish synchronization of all five cameras.
++
++## Further timing analysis
++
++The generator defines MOT frame 1 at the session's UTC reference start and increments by 1/25 s. A nominal MOT frame `n` therefore corresponds to `(n-1)/25` seconds from that reference. Checkpoint coordinates are linearly interpolated between sparse waypoint observations; they are not camera box annotations and may miss actual detours. The source script selects the minimum server-minus-device offset per user and subtracts a common minimum-absolute offset as an assumed packet-delay correction. These are phone-to-server estimates, not five camera-specific corrections. The source script excludes the invited participant from the generated MOT ground truth, so the two annotated identities do not necessarily account for every visible person.
++
++OpenCV-decoded previews retain 5 samples per source second, with labels in file-relative seconds. Actual offset and drift remain unknown. All three previews were reopened and their 5 FPS frame counts verified. Full continuous visual synchronization verification and presentation timestamps remain unmeasured.
++
++## Source visibility polygons
++
++Rasterizing the provided ground-plane polygons at 50 pixels/metre gives approximately 22.0 square metres of HallSeg/HallWide overlap and 7.2 square metres for HallWide/PC. This is a map-configuration estimate, not measured visual calibration. Other polygon pairs produced no positive-area overlap at that raster resolution; this does not prove absence of a narrow shared view or confirm blind spots. PF and PC are connected through the mapped passage/door, while PC and Showroom connect through the showroom doorway; source polygon non-overlap does not prove a direct handoff is visually observable.
+diff --git a/datasets/CITIC_MTMC/previews/README.md b/datasets/CITIC_MTMC/previews/README.md
+--- a/datasets/CITIC_MTMC/previews/README.md
++++ b/datasets/CITIC_MTMC/previews/README.md
+@@ -1,3 +1,3 @@
+ # Preview status
+ 
+-No synchronized mosaic has been generated: camera offsets and residual alignment have not been verified. Provisional equal-file-time still images are in `../contact_sheets/` and must not be interpreted as synchronized evidence.
++Three 5-FPS reduced-resolution mosaics are provided. They align files at equal video-relative time only. Camera offsets and residual alignment have not been verified; do not treat these as synchronized evidence. `preview_manifest.json` records ground-truth candidate times and processing counts.
+diff --git a/datasets/CITIC_MTMC/scenario_report.md b/datasets/CITIC_MTMC/scenario_report.md
+--- a/datasets/CITIC_MTMC/scenario_report.md
++++ b/datasets/CITIC_MTMC/scenario_report.md
+@@ -17,3 +17,11 @@ See matching numbered JPEGs in `contact_sheets/`. These still frames cannot relia
+ ## Provisional selection
+ 
+ Capture 3 is a useful **candidate** for the initial inspection because the sampled sheets show multiple people and activity in hall and passage views. This is not a validated best session. Capture 1 and 2 also show activity and should remain available. A final choice requires continuous review, event correspondence, synchronization and calibration checks; different intervals may be needed for crossing, handover and occlusion tests.
++
++## Ground-truth-guided candidate intervals
++
++The supplied ground-truth generator interpolates waypoint coordinates and excludes one invited participant. The following are candidate times, not validated camera events: capture1 81.96 s (estimated separation 4.19 m), capture2 99.96 s (2.51 m), capture3 69.96 s (0.90 m), 85.96 s (1.37 m), and 117.96 s (1.32 m). Values are based on sparse samples once per second and are not exact minimum distances. See `previews/preview_manifest.json` and the five-camera ±2 s frame sequences named `capture*_gt_candidate*`.
++
++In the capture3 PF sequence at 67.96–71.96 s, two people are visible near the far end of the passage and one begins walking toward the camera. The captures support a multiple-person candidate, not a verified crossing or occlusion. In the capture3 Showroom sequence at 115.96–119.96 s, two people are visible in or near the doorway. In capture2 PC at 97.96–101.96 s, one person walks through the passage. The contact sequences are provisional equal-video-time comparisons; they do not establish that the waypoint identities and pictures are synchronized.
++
++Capture3, approximately 68–72 s in PF and 116–120 s in Showroom, is the best current starting point for reviewing close-proximity or doorway events. Capture2 around 98–102 s in PC is a useful movement example. Capture1 has a larger sampled minimum ground-truth separation (4.19 m) and is a weaker candidate for a close-interaction test, although unsampled or unannotated interactions may exist. Complete occlusion, crossing, re-entry, and same-person cross-camera handoff still require continuous visual confirmation; no ID labels were inferred from the interpolated trajectories.

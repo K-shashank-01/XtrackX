@@ -1,0 +1,50 @@
+diff --git a/ai_engine/local_tracker.py b/ai_engine/local_tracker.py
+--- a/ai_engine/local_tracker.py
++++ b/ai_engine/local_tracker.py
+@@ -31,7 +31,7 @@ class LocalTracker:
+         model_path: str = "yolo11n.pt",
+         confidence_threshold: float = 0.1,
+         tracker_config: str | Path | None = None,
+-        tracker_type: TrackerType = "bytetrack",
++        tracker_type: TrackerType = "botsort",
+     ) -> None:
+         if not camera_id.strip():
+             raise ValueError("camera_id must not be empty")
+diff --git a/ai_engine/video_processor.py b/ai_engine/video_processor.py
+--- a/ai_engine/video_processor.py
++++ b/ai_engine/video_processor.py
+@@ -43,7 +43,7 @@ class VideoProcessor:
+         camera_id: str,
+         model_path: str = "yolo11n.pt",
+         confidence_threshold: float = 0.25,
+-        tracker_type: TrackerType = "bytetrack",
++        tracker_type: TrackerType = "botsort",
+         tracker: LocalTracker | None = None,
+         backend_url: str | None = None,
+         recording_start_timestamp_utc: str | None = None,
+diff --git a/ai_engine/multi_camera_processor.py b/ai_engine/multi_camera_processor.py
+--- a/ai_engine/multi_camera_processor.py
++++ b/ai_engine/multi_camera_processor.py
+@@ -30,7 +30,7 @@ class MultiCameraProcessor:
+         recording_start_timestamp_utc: str | None = None,
+         model_path: str = "yolo11n.pt",
+         confidence_threshold: float = 0.25,
+-        tracker_type: TrackerType = "bytetrack",
++        tracker_type: TrackerType = "botsort",
+         appearance_extractor: AppearanceExtractor | None = None,
+         appearance_confidence_threshold: float = 0.6,
+         appearance_interval_frames: int = 15,
+diff --git a/ai_engine/tracking_demo.py b/ai_engine/tracking_demo.py
+--- a/ai_engine/tracking_demo.py
++++ b/ai_engine/tracking_demo.py
+@@ -27,8 +27,8 @@ def main() -> None:
+     parser.add_argument(
+         "--tracker-type",
+         choices=("bytetrack", "botsort"),
+-        default="bytetrack",
+-        help="Tracker preset to use (default: bytetrack)",
++        default="botsort",
++        help="Tracker preset to use (default: botsort)",
+     )
+     parser.add_argument(
+         "--tracker-config",

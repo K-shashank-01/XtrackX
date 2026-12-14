@@ -1,0 +1,161 @@
+{
+  "sessions": {
+    "capture1": {
+      "HallSeg": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture1/HallSeg.mp4",
+        "fps": 25.0,
+        "frames": 4318,
+        "duration_s": 172.72,
+        "width": 720,
+        "height": 576,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "HallWide": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture1/HallWide.mp4",
+        "fps": 25.0,
+        "frames": 4318,
+        "duration_s": 172.72,
+        "width": 1280,
+        "height": 720,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "PC": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture1/PC.mp4",
+        "fps": 25.0,
+        "frames": 4319,
+        "duration_s": 172.76,
+        "width": 1920,
+        "height": 1080,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "PF": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture1/PF.mp4",
+        "fps": 25.0,
+        "frames": 4318,
+        "duration_s": 172.72,
+        "width": 1920,
+        "height": 1080,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "Showroom": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture1/Showroom.mp4",
+        "fps": 25.0,
+        "frames": 4318,
+        "duration_s": 172.72,
+        "width": 1280,
+        "height": 720,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      }
+    },
+    "capture2": {
+      "HallSeg": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture2/HallSeg.mp4",
+        "fps": 25.0,
+        "frames": 4941,
+        "duration_s": 197.64,
+        "width": 720,
+        "height": 576,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "HallWide": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture2/HallWide.mp4",
+        "fps": 25.0,
+        "frames": 4941,
+        "duration_s": 197.64,
+        "width": 1280,
+        "height": 720,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "PC": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture2/PC.mp4",
+        "fps": 25.0,
+        "frames": 4942,
+        "duration_s": 197.68,
+        "width": 1920,
+        "height": 1080,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "PF": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture2/PF.mp4",
+        "fps": 25.0,
+        "frames": 4941,
+        "duration_s": 197.64,
+        "width": 1920,
+        "height": 1080,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "Showroom": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture2/Showroom.mp4",
+        "fps": 25.0,
+        "frames": 4941,
+        "duration_s": 197.64,
+        "width": 1280,
+        "height": 720,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      }
+    },
+    "capture3": {
+      "HallSeg": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture3/HallSeg.mp4",
+        "fps": 25.0,
+        "frames": 4094,
+        "duration_s": 163.76,
+        "width": 720,
+        "height": 576,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "HallWide": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture3/HallWide.mp4",
+        "fps": 25.0,
+        "frames": 4094,
+        "duration_s": 163.76,
+        "width": 1280,
+        "height": 720,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "PC": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture3/PC.mp4",
+        "fps": 25.0,
+        "frames": 4095,
+        "duration_s": 163.8,
+        "width": 1920,
+        "height": 1080,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "PF": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture3/PF.mp4",
+        "fps": 25.0,
+        "frames": 4094,
+        "duration_s": 163.76,
+        "width": 1920,
+        "height": 1080,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      },
+      "Showroom": {
+        "file": "GTEC-UDC-citic-mtmc-dataset-7b2f3a6/capture3/Showroom.mp4",
+        "fps": 25.0,
+        "frames": 4094,
+        "duration_s": 163.76,
+        "width": 1280,
+        "height": 720,
+        "camera_offset_s": null,
+        "sync_status": "unverified"
+      }
+    }
+  },
+  "offsets_status": "unknown - timestamps are video-relative, not validated synchronization"
+}

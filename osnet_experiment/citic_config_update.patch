@@ -1,0 +1,16 @@
+diff --git a/datasets/CITIC_MTMC/dataset_config.json b/datasets/CITIC_MTMC/dataset_config.json
+--- a/datasets/CITIC_MTMC/dataset_config.json
++++ b/datasets/CITIC_MTMC/dataset_config.json
+@@ -1,2 +1,12 @@
+ {
++  "preview_alignment": "provisional: equal video-relative timestamps; actual camera offsets and drift unknown",
++  "preview_fps": 5,
++  "preview_manifest": "previews/preview_manifest.json",
++  "provisional_previews": {
++    "capture1": "previews/capture1_provisional.mp4",
++    "capture2": "previews/capture2_provisional.mp4",
++    "capture3": "previews/capture3_provisional.mp4"
++  },
++  "ground_truth_convention": "1-based frame index at 25fps relative to source-script session reference; waypoint-interpolated positions",
++  "camera_overlap_note": "source visibility polygons are estimates, not independently validated",
+   "sessions": {

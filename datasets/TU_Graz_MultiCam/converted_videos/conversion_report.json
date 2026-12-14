@@ -1,0 +1,79 @@
+{
+  "fps": 25,
+  "fps_status": "provisional; original FPS not found",
+  "source": "C:\\Users\\shash\\Downloads\\medium.zip",
+  "videos": [
+    {
+      "session": "set1",
+      "camera": 1,
+      "path": "C:\\Users\\shash\\TrackVision-AI\\datasets\\TU_Graz_MultiCam\\converted_videos\\set1\\cam1.mp4",
+      "frames": 2589,
+      "first_frame": 0,
+      "last_frame": 2588,
+      "resolution": [
+        384,
+        288
+      ]
+    },
+    {
+      "session": "set1",
+      "camera": 2,
+      "path": "C:\\Users\\shash\\TrackVision-AI\\datasets\\TU_Graz_MultiCam\\converted_videos\\set1\\cam2.mp4",
+      "frames": 2589,
+      "first_frame": 0,
+      "last_frame": 2588,
+      "resolution": [
+        384,
+        288
+      ]
+    },
+    {
+      "session": "set1",
+      "camera": 3,
+      "path": "C:\\Users\\shash\\TrackVision-AI\\datasets\\TU_Graz_MultiCam\\converted_videos\\set1\\cam3.mp4",
+      "frames": 2589,
+      "first_frame": 0,
+      "last_frame": 2588,
+      "resolution": [
+        384,
+        288
+      ]
+    },
+    {
+      "session": "set2",
+      "camera": 1,
+      "path": "C:\\Users\\shash\\TrackVision-AI\\datasets\\TU_Graz_MultiCam\\converted_videos\\set2\\cam1.mp4",
+      "frames": 2132,
+      "first_frame": 0,
+      "last_frame": 2131,
+      "resolution": [
+        384,
+        288
+      ]
+    },
+    {
+      "session": "set2",
+      "camera": 2,
+      "path": "C:\\Users\\shash\\TrackVision-AI\\datasets\\TU_Graz_MultiCam\\converted_videos\\set2\\cam2.mp4",
+      "frames": 2132,
+      "first_frame": 0,
+      "last_frame": 2131,
+      "resolution": [
+        384,
+        288
+      ]
+    },
+    {
+      "session": "set2",
+      "camera": 3,
+      "path": "C:\\Users\\shash\\TrackVision-AI\\datasets\\TU_Graz_MultiCam\\converted_videos\\set2\\cam3.mp4",
+      "frames": 2132,
+      "first_frame": 0,
+      "last_frame": 2131,
+      "resolution": [
+        384,
+        288
+      ]
+    }
+  ]
+}
